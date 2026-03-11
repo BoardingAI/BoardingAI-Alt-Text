@@ -1,0 +1,340 @@
+# Copyright (C) 2023 BoardingAI
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BoardingAI Alt Text 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/boardingai-alt-"
+"text\n"
+"POT-Creation-Date: 2023-09-11T23:00:37+00:00\n"
+"PO-Revision-Date: 2023-09-16 18:07-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.3.2\n"
+"X-Domain: ai-alt-tags\n"
+
+#. Plugin Name of the plugin
+msgid "BoardingAI Alt Text"
+msgstr "BoardingAI Alt 텍스트"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://boardingai.wpengine.com"
+msgstr "https://boardingai.wpengine.com"
+
+#. Description of the plugin
+msgid ""
+"Automatically generate alt text for images with Artificial Intelligence for "
+"better accessibility and SEO. Batch process all posts, with WP CLI "
+"integration for faster execution."
+msgstr ""
+"인공 지능을 이용하여 이미지에 대한 alt 텍스트를 자동으로 생성하여 접근성과 "
+"SEO를 향상시킵니다. 모든 게시물을 일괄 처리하며, WP CLI 통합으로 더 빠른 실행"
+"이 가능합니다."
+
+#. Author of the plugin
+msgid "BoardingAI"
+msgstr "BoardingAI"
+
+#: admin-ui.php:113
+msgid ""
+"BoardingAI Alt Text automatically adds Alt Text to your images within your "
+"posts and pages, ensuring content is accessible and appealing, boosting SEO, "
+"raising reader engagement, and assisting in legal compliance."
+msgstr ""
+"BoardingAI Alt 텍스트는 게시물과 페이지 내의 이미지에 자동으로 Alt 텍스트를 "
+"추가하여 콘텐츠의 접근성을 보장하고, SEO를 향상시키며, 독자 참여를 높이고, 법"
+"적 준수를 돕습니다."
+
+#: admin-ui.php:118
+msgid "Settings saved."
+msgstr "설정이 저장되었습니다."
+
+#: admin-ui.php:119
+msgid "Dismiss this notice."
+msgstr "이 알림을 닫습니다."
+
+#: admin-ui.php:131
+msgid "General Settings"
+msgstr "일반 설정"
+
+#: admin-ui.php:135
+msgid "API Key"
+msgstr "API 키"
+
+#: admin-ui.php:145
+msgid "Alt Text Language"
+msgstr "Alt 텍스트 언어"
+
+#: admin-ui.php:149
+msgid "English"
+msgstr "영어"
+
+#: admin-ui.php:150
+msgid "French"
+msgstr "프랑스어"
+
+#: admin-ui.php:151
+msgid "German"
+msgstr "독일어"
+
+#: admin-ui.php:152
+msgid "Indonesian"
+msgstr "인도네시아어"
+
+#: admin-ui.php:153
+msgid "Japanese"
+msgstr "일본어"
+
+#: admin-ui.php:154
+msgid "Korean"
+msgstr "한국어"
+
+#: admin-ui.php:155
+msgid "Portuguese (Brazilian)"
+msgstr "포르투갈어 (브라질)"
+
+#: admin-ui.php:156
+msgid "Spanish"
+msgstr "스페인어"
+
+#: admin-ui.php:164 admin-ui.php:175
+msgid "WordPress Database"
+msgstr "워드프레스 데이터베이스"
+
+#: admin-ui.php:168
+msgid "Include Featured Images"
+msgstr "특징 이미지 포함"
+
+#: admin-ui.php:179
+msgid "Include Media Library"
+msgstr "미디어 라이브러리 포함"
+
+#: admin-ui.php:186
+msgid "Admin Debugging"
+msgstr "관리자 디버깅"
+
+#: admin-ui.php:190
+msgid "Enable Debugging"
+msgstr "디버깅 활성화"
+
+#: admin-ui.php:198
+msgid "Model Version"
+msgstr "모델 버전"
+
+#: admin-ui.php:210
+msgid "Image Analysis Report"
+msgstr "이미지 분석 보고서"
+
+#: admin-ui.php:213
+msgid "Images without Alt Text:"
+msgstr "Alt 텍스트가 없는 이미지:"
+
+#: admin-ui.php:216
+msgid "Total Number of Published Images:"
+msgstr "게시된 이미지의 총 수:"
+
+#: admin-ui.php:219
+msgid "Images with Optimized Alt Text Across the Network:"
+msgstr "네트워크 전체에서 최적화된 Alt 텍스트를 가진 이미지:"
+
+#: admin-ui.php:232
+msgid "Automatic Alt Text Settings"
+msgstr "자동 Alt 텍스트 설정"
+
+#: admin-ui.php:236
+msgid "Automatic Generate"
+msgstr "자동 생성"
+
+#: admin-ui.php:240
+msgid ""
+"Automatically generate Alt Text for EMPTY images when you publish or update "
+"a post or page."
+msgstr ""
+"게시물이나 페이지를 게시하거나 업데이트할 때 EMPTY 이미지에 대해 Alt 텍스트"
+"를 자동으로 생성합니다."
+
+#: admin-ui.php:247
+msgid "Automatic Overwrite"
+msgstr "자동 덮어쓰기"
+
+#: admin-ui.php:251
+msgid ""
+"Automatically generate Alt Text for ALL images when you publish or update a "
+"post or page. This setting will overwrite manually written alt text."
+msgstr ""
+"게시물이나 페이지를 게시하거나 업데이트할 때 모든 이미지에 대해 Alt 텍스트를 "
+"자동으로 생성합니다. 이 설정은 수동으로 작성된 alt 텍스트를 덮어씁니다."
+
+#: admin-ui.php:258
+msgid "Save Changes"
+msgstr "변경 사항 저장"
+
+#: admin-ui.php:265
+msgid "BoardingAI Alt Text 1.0.0"
+msgstr "BoardingAI Alt 텍스트 1.0.0"
+
+#: admin-ui.php:266
+msgid "What is alt text?"
+msgstr "alt 텍스트란 무엇인가요?"
+
+#: admin-ui.php:267
+msgid ""
+"An alt tag, also known as \"alt attribute\" and \"alt description\", is an "
+"HTML attribute applied to image tags to provide a text alternative for "
+"search engines."
+msgstr ""
+"alt 태그는 “alt 속성” 및 “alt 설명”으로도 알려져 있으며, 검색 엔진을 위한 텍"
+"스트 대체를 제공하기 위해 이미지 태그에 적용되는 HTML 속성입니다."
+
+#: admin-ui.php:268
+msgid "How Image Alt Tags and Meta Data Help SEO"
+msgstr "이미지 Alt 태그와 메타 데이터가 SEO에 어떻게 도움이 되는가?"
+
+#: admin-ui.php:269
+msgid ""
+"Utilizing alt tags and meta data facilitates precise search engine indexing "
+"for improved page ranking. They directly contribute to SEO effectiveness by "
+"enhancing image visibility in image-based and organic searches."
+msgstr ""
+"alt 태그와 메타 데이터를 활용하면 검색 엔진 색인이 정확해져 페이지 순위가 향"
+"상됩니다. 이들은 이미지 기반 검색과 자연 검색에서 이미지 가시성을 향상시킴으"
+"로써 SEO 효과에 직접 기여합니다."
+
+#: admin-ui.php:270
+msgid "Support & Documentation"
+msgstr "지원 및 문서"
+
+#: admin-ui.php:278
+msgid "Bulk Edit Settings"
+msgstr "일괄 편집 설정"
+
+#: admin-ui.php:279
+msgid "Generate Alt Text for ALL images within your published posts and pages."
+msgstr ""
+"게시된 모든 게시물과 페이지 내의 모든 이미지에 대해 Alt 텍스트를 생성합니다."
+
+#: admin-ui.php:283
+msgid "Bulk Generate"
+msgstr "일괄 생성"
+
+#: admin-ui.php:287
+msgid "Generate for Images without Alt Text"
+msgstr "Alt 텍스트가 없는 이미지에 대해 생성"
+
+#: admin-ui.php:288
+msgid ""
+"Adds alt text to images that don't have them. Existing alt text remains "
+"unchanged."
+msgstr ""
+"Alt 텍스트가 없는 이미지에 Alt 텍스트를 추가합니다. 기존의 Alt 텍스트는 변경"
+"되지 않습니다."
+
+#: admin-ui.php:295
+msgid "Bulk Overwrite"
+msgstr "일괄 덮어쓰기"
+
+#: admin-ui.php:299
+msgid "Overwrite Existing"
+msgstr "기존 덮어쓰기"
+
+#: admin-ui.php:300
+msgid "Generates new alt text for all images, replacing any existing alt text."
+msgstr ""
+"모든 이미지에 대해 새로운 alt 텍스트를 생성하고, 기존의 alt 텍스트를 대체합니"
+"다."
+
+#: admin-ui.php:307
+msgid "Bulk Edit"
+msgstr "일괄 편집"
+
+#: admin-ui.php:317
+msgid "DO NOT CLOSE THIS WINDOW."
+msgstr "이 창을 닫지 마세요."
+
+#: admin-ui.php:317
+msgid "Processing alt text"
+msgstr "alt 텍스트 처리 중"
+
+#: admin-ui.php:317
+msgid "completed..."
+msgstr "완료…"
+
+#: admin-ui.php:323
+msgid "Pro users: For faster batching, use the WP CLI command:"
+msgstr "프로 사용자: 더 빠른 일괄 처리를 위해 WP CLI 명령을 사용하세요:"
+
+#: admin-ui.php:332
+msgid "Save Settings"
+msgstr "설정 저장"
+
+#: index.php:579
+msgid "Invalid request error occurred."
+msgstr "잘못된 요청 오류가 발생했습니다."
+
+#: index.php:584
+msgid "Invalid image URL error occurred."
+msgstr "잘못된 이미지 URL 오류가 발생했습니다."
+
+#: index.php:589
+msgid "Invalid image size error occurred."
+msgstr "잘못된 이미지 크기 오류가 발생했습니다."
+
+#: index.php:594
+msgid "Not supported visual feature error occurred."
+msgstr "지원되지 않는 시각적 기능 오류가 발생했습니다."
+
+#: index.php:599
+msgid "Invalid image format error occurred."
+msgstr "잘못된 이미지 형식 오류가 발생했습니다."
+
+#: index.php:604
+msgid "Unsupported image error occurred."
+msgstr "지원되지 않는 이미지 오류가 발생했습니다."
+
+#: index.php:609
+msgid "Unsupported language error occurred."
+msgstr "지원되지 않는 언어 오류가 발생했습니다."
+
+#: index.php:614
+msgid "Bad argument error occurred."
+msgstr "잘못된 인수 오류가 발생했습니다."
+
+#: index.php:619
+msgid "Timeout error occurred."
+msgstr "시간 초과 오류가 발생했습니다."
+
+#: index.php:624
+msgid "Internal server error occurred."
+msgstr "내부 서버 오류가 발생했습니다."
+
+#: index.php:629
+msgid "An unknown error occurred."
+msgstr "알 수 없는 오류가 발생했습니다."
+
+#: index.php:703
+msgid "Unable to get image details"
+msgstr "이미지 세부 정보를 가져올 수 없습니다."
+
+#: index.php:745
+msgid "Image filesize exceeds the maximum allowed size"
+msgstr "이미지 파일 크기가 허용된 최대 크기를 초과합니다."
+
+#: index.php:750
+msgid "Image dimensions are outside the allowed range"
+msgstr "이미지 차원이 허용된 범위를 벗어납니다."
+
+#: index.php:755
+msgid "Image type is not supported"
+msgstr "이미지 유형이 지원되지 않습니다."
+
+#: index.php:1025
+msgid "Bulk Edit Alt Text"
+msgstr "일괄 편집 Alt 텍스트"
+
+#: index.php:1208
+msgid "Bulk edit process completed."
+msgstr "일괄 편집 과정이 완료되었습니다."

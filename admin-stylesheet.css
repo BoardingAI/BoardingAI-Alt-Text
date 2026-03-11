@@ -1,0 +1,206 @@
+#batch-ai-progress-wrapper {
+  display: none;
+}
+#batch-ai-progress {
+  width: 100%;
+  height: 40px;
+  position: relative;
+  border: 2px solid #ccc;
+  border-radius: 1rem;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+#batch-ai-progress span {
+  position: absolute;
+  height: 100%;
+  width: 0;
+  transition: width 0.2s ease-in-out;
+}
+.dashicons-info-outline {
+  color: #2271b1;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+#image-analysis-wrapper {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#image-analysis-report {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #f5f5f5;
+  width: 95%;
+  box-sizing: border-box;
+}
+#image-analysis-report p {
+  margin: 5px 0;
+  text-align: center;
+}
+#image-analysis-report strong {
+  font-weight: bold;
+}
+#total-images,
+#missing-alt-text,
+#total-images-processed-number {
+  font-size: large;
+  color: #2271b1;
+  font-weight: bold;
+}
+#batch-ai-progress-wrapper.finished {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+}
+#batch-ai-progress-wrapper.finished p.success {
+  color: #46b450;
+}
+#batch-ai-progress-wrapper.finished p.error {
+  color: #dc3232;
+}
+.settings-wrapper {
+  flex-direction: column;
+}
+.settings-section {
+  flex: 1 0 calc(60% - 1rem);
+  margin-bottom: 2rem;
+}
+.field {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 1rem;
+  max-width: 800px;
+}
+.label {
+  text-align: left;
+  margin-right: 1rem;
+  width: 20%;
+  font-weight: bold;
+}
+.input {
+  text-align: left;
+  margin-left: 1rem;
+  width: 80%;
+}
+.automatic-field .label {
+  margin-right: 1rem;
+  width: 20%;
+}
+.automatic-field .input {
+  margin-left: 1rem;
+  width: 80%;
+}
+.bulk-field .label {
+  margin-right: 1rem;
+  width: 20%;
+}
+.bulk-field .input {
+  margin-left: 1rem;
+  width: 80%;
+}
+.animated-gradient {
+  background: repeating-linear-gradient(to right, #2271b1 0%, #5aa4df 50%, #2271b1 100%);
+  width: 100%;
+  background-size: 200% auto;
+  background-position: 0 100%;
+  animation: gradient 2s infinite;
+  animation-fill-mode: forwards;
+  animation-timing-function: linear;
+}
+@keyframes gradient {
+  0% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+.button-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.button-wrapper .button {
+  margin: 0.5rem;
+  flex: 1 0 auto;
+}
+.settings-section h4 {
+  font-size: 1.5em;
+}
+.field.button-field {
+  padding-left: 0;
+  margin-left: 0;
+}
+.custom-button {
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.button-field {
+  margin-left: 0%;
+}
+.button-field .button {
+  align-self: flex-start;
+}
+.settings-wrapper {
+  position: relative;
+}
+.image-analysis-top-right {
+  right: 0;
+  width: 300px;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+}
+.boardingai-info-top-right {
+  right: 0;
+  width: 400px;
+  background-color: #f5f5f5;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+}
+@media (max-width: 768px) {
+  .settings-section {
+    flex: 1 0 100%;
+  }
+  .field {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .label {
+    text-align: left;
+    margin-right: 0;
+    margin-bottom: 0.5rem;
+  }
+  .input {
+    flex: 1;
+  }
+  .settings-wrapper {
+    flex-direction: column;
+  }
+  .settings-section {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .button-wrapper {
+    flex-direction: column;
+  }
+  .button-wrapper .button {
+    margin: 10px 0;
+  }
+}

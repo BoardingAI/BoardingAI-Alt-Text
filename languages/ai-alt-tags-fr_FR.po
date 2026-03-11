@@ -1,0 +1,348 @@
+# Copyright (C) 2023 BoardingAI
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BoardingAI Alt Text 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/boardingai-alt-text\n"
+"POT-Creation-Date: 2023-09-11T23:00:37+00:00\n"
+"PO-Revision-Date: 2023-09-11 21:45-0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.3.2\n"
+"X-Domain: ai-alt-tags\n"
+
+#. Plugin Name of the plugin
+msgid "BoardingAI Alt Text"
+msgstr "BoardingAI Texte alternatif"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://boardingai.wpengine.com"
+msgstr "https://boardingai.wpengine.com"
+
+#. Description of the plugin
+msgid ""
+"Automatically generate alt text for images with Artificial Intelligence for "
+"better accessibility and SEO. Batch process all posts, with WP CLI "
+"integration for faster execution."
+msgstr ""
+"Générez automatiquement du texte alternatif pour les images avec "
+"l’Intelligence Artificielle pour une meilleure accessibilité et un meilleur "
+"SEO. Traitez en lot tous les posts, avec une intégration WP CLI pour une "
+"exécution plus rapide."
+
+#. Author of the plugin
+msgid "BoardingAI"
+msgstr "BoardingAI"
+
+#: admin-ui.php:113
+msgid ""
+"BoardingAI Alt Text automatically adds Alt Text to your images within your "
+"posts and pages, ensuring content is accessible and appealing, boosting SEO, "
+"raising reader engagement, and assisting in legal compliance."
+msgstr ""
+"BoardingAI Texte alternatif ajoute automatiquement du texte alternatif à vos "
+"images dans vos articles et pages, garantissant un contenu accessible et "
+"attrayant, boostant le SEO, augmentant l’engagement des lecteurs et aidant à "
+"la conformité légale."
+
+#: admin-ui.php:118
+msgid "Settings saved."
+msgstr "Paramètres enregistrés."
+
+#: admin-ui.php:119
+msgid "Dismiss this notice."
+msgstr "Ignorer cet avis."
+
+#: admin-ui.php:131
+msgid "General Settings"
+msgstr "Paramètres généraux"
+
+#: admin-ui.php:135
+msgid "API Key"
+msgstr "Clé API"
+
+#: admin-ui.php:145
+msgid "Alt Text Language"
+msgstr "Langue du texte alternatif"
+
+#: admin-ui.php:149
+msgid "English"
+msgstr "Anglais"
+
+#: admin-ui.php:150
+msgid "French"
+msgstr "Français"
+
+#: admin-ui.php:151
+msgid "German"
+msgstr "Allemand"
+
+#: admin-ui.php:152
+msgid "Indonesian"
+msgstr "Indonésien"
+
+#: admin-ui.php:153
+msgid "Japanese"
+msgstr "Japonais"
+
+#: admin-ui.php:154
+msgid "Korean"
+msgstr "Coréen"
+
+#: admin-ui.php:155
+msgid "Portuguese (Brazilian)"
+msgstr "Portugais (Brésilien)"
+
+#: admin-ui.php:156
+msgid "Spanish"
+msgstr "Espagnol"
+
+#: admin-ui.php:164 admin-ui.php:175
+msgid "WordPress Database"
+msgstr "Base de données WordPress"
+
+#: admin-ui.php:168
+msgid "Include Featured Images"
+msgstr "Inclure les images en vedette"
+
+#: admin-ui.php:179
+msgid "Include Media Library"
+msgstr "Inclure la bibliothèque de médias"
+
+#: admin-ui.php:186
+msgid "Admin Debugging"
+msgstr "Débogage Admin"
+
+#: admin-ui.php:190
+msgid "Enable Debugging"
+msgstr "Activer le débogage"
+
+#: admin-ui.php:198
+msgid "Model Version"
+msgstr "Version du modèle"
+
+#: admin-ui.php:210
+msgid "Image Analysis Report"
+msgstr "Rapport d’analyse d’image"
+
+#: admin-ui.php:213
+msgid "Images without Alt Text:"
+msgstr "Images sans texte alternatif:"
+
+#: admin-ui.php:216
+msgid "Total Number of Published Images:"
+msgstr "Nombre total d’images publiées:"
+
+#: admin-ui.php:219
+msgid "Images with Optimized Alt Text Across the Network:"
+msgstr "Images avec texte alternatif optimisé à travers le réseau:"
+
+#: admin-ui.php:232
+msgid "Automatic Alt Text Settings"
+msgstr "Paramètres de texte alternatif automatique"
+
+#: admin-ui.php:236
+msgid "Automatic Generate"
+msgstr "Génération automatique"
+
+#: admin-ui.php:240
+msgid ""
+"Automatically generate Alt Text for EMPTY images when you publish or update "
+"a post or page."
+msgstr ""
+"Générer automatiquement du texte alternatif pour les images VIDES lorsque "
+"vous publiez ou mettez à jour un article ou une page."
+
+#: admin-ui.php:247
+msgid "Automatic Overwrite"
+msgstr "Écrasement automatique"
+
+#: admin-ui.php:251
+msgid ""
+"Automatically generate Alt Text for ALL images when you publish or update a "
+"post or page. This setting will overwrite manually written alt text."
+msgstr ""
+"Générer automatiquement du texte alternatif pour TOUTES les images lorsque "
+"vous publiez ou mettez à jour un article ou une page. Ce paramètre écrasera "
+"le texte alternatif écrit manuellement."
+
+#: admin-ui.php:258
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+#: admin-ui.php:265
+msgid "BoardingAI Alt Text 1.0.0"
+msgstr "BoardingAI Texte alternatif 1.0.0"
+
+#: admin-ui.php:266
+msgid "What is alt text?"
+msgstr "Qu’est-ce que le texte alternatif?"
+
+#: admin-ui.php:267
+msgid ""
+"An alt tag, also known as \"alt attribute\" and \"alt description\", is an "
+"HTML attribute applied to image tags to provide a text alternative for "
+"search engines."
+msgstr ""
+"Une balise alt, également connue sous le nom d’”attribut alt” et de "
+"”description alt”, est un attribut HTML appliqué aux balises d’image pour "
+"fournir une alternative textuelle pour les moteurs de recherche."
+
+#: admin-ui.php:268
+msgid "How Image Alt Tags and Meta Data Help SEO"
+msgstr "Comment les balises Alt d’image et les métadonnées aident le SEO"
+
+#: admin-ui.php:269
+msgid ""
+"Utilizing alt tags and meta data facilitates precise search engine indexing "
+"for improved page ranking. They directly contribute to SEO effectiveness by "
+"enhancing image visibility in image-based and organic searches."
+msgstr ""
+"L’utilisation de balises alt et de métadonnées facilite l’indexation précise "
+"des moteurs de recherche pour améliorer le classement des pages. Ils "
+"contribuent directement à l’efficacité du SEO en améliorant la visibilité "
+"des images dans les recherches basées sur les images et les recherches "
+"organiques."
+
+#: admin-ui.php:270
+msgid "Support & Documentation"
+msgstr "Support & Documentation"
+
+#: admin-ui.php:278
+msgid "Bulk Edit Settings"
+msgstr "Paramètres d’édition en masse"
+
+#: admin-ui.php:279
+msgid "Generate Alt Text for ALL images within your published posts and pages."
+msgstr ""
+"Générer du texte alternatif pour TOUTES les images dans vos articles et "
+"pages publiés."
+
+#: admin-ui.php:283
+msgid "Bulk Generate"
+msgstr "Génération en masse"
+
+#: admin-ui.php:287
+msgid "Generate for Images without Alt Text"
+msgstr "Générer pour les images sans texte alternatif"
+
+#: admin-ui.php:288
+msgid ""
+"Adds alt text to images that don't have them. Existing alt text remains "
+"unchanged."
+msgstr ""
+"Ajoute du texte alternatif aux images qui n’en ont pas. Le texte alternatif "
+"existant reste inchangé."
+
+#: admin-ui.php:295
+msgid "Bulk Overwrite"
+msgstr "Écrasement en masse"
+
+#: admin-ui.php:299
+msgid "Overwrite Existing"
+msgstr "Écraser l’existant"
+
+#: admin-ui.php:300
+msgid "Generates new alt text for all images, replacing any existing alt text."
+msgstr ""
+"Génère un nouveau texte alternatif pour toutes les images, en remplaçant "
+"tout texte alternatif existant."
+
+#: admin-ui.php:307
+msgid "Bulk Edit"
+msgstr "Édition en masse"
+
+#: admin-ui.php:317
+msgid "DO NOT CLOSE THIS WINDOW."
+msgstr "NE FERMEZ PAS CETTE FENÊTRE."
+
+#: admin-ui.php:317
+msgid "Processing alt text"
+msgstr "Traitement du texte alternatif"
+
+#: admin-ui.php:317
+msgid "completed..."
+msgstr "terminé…"
+
+#: admin-ui.php:323
+msgid "Pro users: For faster batching, use the WP CLI command:"
+msgstr ""
+"Utilisateurs Pro: Pour un traitement par lots plus rapide, utilisez la "
+"commande WP CLI:"
+
+#: admin-ui.php:332
+msgid "Save Settings"
+msgstr "Enregistrer les paramètres"
+
+#: index.php:579
+msgid "Invalid request error occurred."
+msgstr "Une erreur de demande invalide s’est produite."
+
+#: index.php:584
+msgid "Invalid image URL error occurred."
+msgstr "Une erreur d’URL d’image invalide s’est produite."
+
+#: index.php:589
+msgid "Invalid image size error occurred."
+msgstr "Une erreur de taille d’image invalide s’est produite."
+
+#: index.php:594
+msgid "Not supported visual feature error occurred."
+msgstr "Une erreur de fonction visuelle non prise en charge s’est produite."
+
+#: index.php:599
+msgid "Invalid image format error occurred."
+msgstr "Une erreur de format d’image invalide s’est produite."
+
+#: index.php:604
+msgid "Unsupported image error occurred."
+msgstr "Une erreur d’image non prise en charge s’est produite."
+
+#: index.php:609
+msgid "Unsupported language error occurred."
+msgstr "Une erreur de langue non prise en charge s’est produite."
+
+#: index.php:614
+msgid "Bad argument error occurred."
+msgstr "Une erreur de mauvais argument s’est produite."
+
+#: index.php:619
+msgid "Timeout error occurred."
+msgstr "Une erreur de délai d’attente s’est produite."
+
+#: index.php:624
+msgid "Internal server error occurred."
+msgstr "Une erreur interne du serveur s’est produite."
+
+#: index.php:629
+msgid "An unknown error occurred."
+msgstr "Une erreur inconnue s’est produite."
+
+#: index.php:703
+msgid "Unable to get image details"
+msgstr "Impossible d’obtenir les détails de l’image"
+
+#: index.php:745
+msgid "Image filesize exceeds the maximum allowed size"
+msgstr "La taille du fichier image dépasse la taille maximale autorisée"
+
+#: index.php:750
+msgid "Image dimensions are outside the allowed range"
+msgstr "Les dimensions de l’image sont en dehors de la plage autorisée"
+
+#: index.php:755
+msgid "Image type is not supported"
+msgstr "Le type d’image n’est pas pris en charge"
+
+#: index.php:1025
+msgid "Bulk Edit Alt Text"
+msgstr "Édition en masse du texte alternatif"
+
+#: index.php:1208
+msgid "Bulk edit process completed."
+msgstr "Processus d’édition en masse terminé."
